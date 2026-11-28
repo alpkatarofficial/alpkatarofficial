@@ -13,5 +13,5 @@ To connect with me via: LinkedIn https://www.linkedin.com/in/s-alp-katar/, email
 ## Project 1: Exploratory Data Analytics(EDA) – SQL Project
 End-to-end PostgreSQL EDA across customer, product, and sales tables covering schema, dates, KPIs, category/country breakdowns, and rankings, adapted from Data With Baraa.
 
-[View SQL queryies](https://github.com/alpkatarofficial/SQL-Projects/tree/main/Project%201%20-%20EDA%20(Guided)/SQL_Files)
+[View SQL queries](https://github.com/alpkatarofficial/SQL-Projects/tree/main/Project%201%20-%20EDA%20(Guided)/SQL_Files)
 
