@@ -11,7 +11,7 @@ To turn data into actionable insights and recommendation for businesses to use. 
 Feel free to connect with me via: LinkedIn https://www.linkedin.com/in/s-alp-katar/, email: suleymanalpkatar@outlook.com
 
 ## Project 1: Exploratory Data Analytics(EDA) – SQL Project
-Interactive Tableau dashboard analyzing year-over-year sales, trends, and product subcategories for US-based data. Features key metrics (sales, profits, quantity) with dynamic filters for real-time exploration. 
+End-to-end PostgreSQL EDA across customer, product, and sales tables covering schema, dates, KPIs, category/country breakdowns, and rankings, adapted from Data With Baraa.
 
 
 
