@@ -10,7 +10,7 @@ To turn data into actionable insights and recommendation for businesses to use. 
 
 To connect with me via: LinkedIn https://www.linkedin.com/in/s-alp-katar/, email: suleymanalpkatar@outlook.com
 
-## Project 1: Exploratory Data Analytics(EDA) – SQL Project
+## Project 1: Exploratory Data Analytics (EDA) with SQL
 End-to-end PostgreSQL EDA across customer, product, and sales tables covering schema, dates, KPIs, category/country breakdowns, and rankings, adapted from Data With Baraa.
 
 [View SQL queries](https://github.com/alpkatarofficial/SQL-Projects/tree/main/Project%201%20-%20EDA%20(Guided)/SQL_Files)
