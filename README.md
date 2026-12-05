@@ -16,5 +16,9 @@ Multi-table exploratory data analysis across a relational retail warehouse datas
 
 [View my SQL code for this project](https://github.com/alpkatarofficial/alpkatarofficial/blob/main/retail-warehouse-sql-eda/sql_files/05_performance_analysis.sql)
 
+<div align="center">
+  <img width="900" alt="Grain Isolation for Store Revenue and Payroll" src="https://github.com/user-attachments/assets/4955368a-a0a5-4667-a904-6db92244548c">
+</div>
+
 
 
